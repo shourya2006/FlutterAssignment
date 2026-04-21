@@ -1,0 +1,29 @@
+# Master Gitignore
+
+# Node.js (Server)
+Server/node_modules/
+Server/.env
+Server/*.log
+Server/pids
+Server/*.pid
+Server/*.seed
+Server/*.pid.lock
+
+# Flutter (Client)
+Client/.dart_tool/
+Client/.flutter-plugins
+Client/.flutter-plugins-dependencies
+Client/.pub-cache/
+Client/.pub/
+Client/build/
+Client/.idea/
+Client/*.iml
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
