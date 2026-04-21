@@ -42,7 +42,7 @@ router.get('/insights', async (req, res) => {
         let topCategoryInsight = "";
         if (categoryWise.length > 0) {
             const top = categoryWise.reduce((prev, curr) => (prev.total > curr.total) ? prev : curr);
-            topCategoryInsight = `Most of your spending is on ${top._id.toUpperCase()} ($${top.total.toFixed(2)}).`;
+            topCategoryInsight = `Most of your spending is on ${top._id.toUpperCase()} (₹${top.total.toFixed(2)}).`;
         }
 
         res.json({

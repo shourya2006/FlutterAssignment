@@ -13,7 +13,7 @@ class InsightsScreen extends StatefulWidget {
 class _InsightsScreenState extends State<InsightsScreen> {
   late Future<Map<String, dynamic>> _insightsFuture;
 
-  static const String apiUrl = 'http://10.0.2.2:5001/api/expense/insights';
+  static const String apiUrl = 'http://localhost:5001/api/expense/insights';
 
   @override
   void initState() {
@@ -76,7 +76,7 @@ class _InsightsScreenState extends State<InsightsScreen> {
                       children: [
                         const Text('Total Budget Spent', style: TextStyle(fontSize: 16)),
                         const SizedBox(height: 8),
-                        Text('\$${totalSpend.toStringAsFixed(2)}', 
+                        Text('₹${totalSpend.toStringAsFixed(2)}', 
                           style: const TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.blue)),
                       ],
                     ),
@@ -110,7 +110,7 @@ class _InsightsScreenState extends State<InsightsScreen> {
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
                             Text(category.name.toUpperCase(), style: const TextStyle(fontWeight: FontWeight.bold)),
-                            Text('\$${amount.toStringAsFixed(2)} (${(percentage * 100).toStringAsFixed(0)}%)'),
+                            Text('₹${amount.toStringAsFixed(2)} (${(percentage * 100).toStringAsFixed(0)}%)'),
                           ],
                         ),
                         const SizedBox(height: 8),

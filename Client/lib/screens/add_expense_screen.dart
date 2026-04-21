@@ -21,7 +21,7 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
   ExpenseCategory _selectedCategory = ExpenseCategory.food;
   bool _isLoading = false;
 
-  static const String apiUrl = 'http://10.0.2.2:5001/api/expense/add';
+  static const String apiUrl = 'http://localhost:5001/api/expense/add';
 
   void _presentDatePicker() async {
     final pickedDate = await showDatePicker(
@@ -100,7 +100,7 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
               const SizedBox(height: 16),
               TextFormField(
                 controller: _amountController,
-                decoration: const InputDecoration(labelText: 'Amount (\$)', border: OutlineInputBorder()),
+                decoration: const InputDecoration(labelText: 'Amount (₹)', border: OutlineInputBorder()),
                 keyboardType: const TextInputType.numberWithOptions(decimal: true),
                 validator: (val) => (val == null || double.tryParse(val) == null) ? 'Enter a valid amount' : null,
               ),

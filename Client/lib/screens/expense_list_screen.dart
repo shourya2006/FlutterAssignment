@@ -16,7 +16,7 @@ class ExpenseListScreen extends StatefulWidget {
 class _ExpenseListScreenState extends State<ExpenseListScreen> {
   late Future<List<Expense>> _expensesFuture;
 
-  static const String apiUrl = 'http://10.0.2.2:5001/api/expense/get';
+  static const String apiUrl = 'http://localhost:5001/api/expense/get';
 
   @override
   void initState() {
@@ -120,7 +120,7 @@ class _ExpenseListScreenState extends State<ExpenseListScreen> {
                     title: Text(expense.title, style: const TextStyle(fontWeight: FontWeight.bold)),
                     subtitle: Text(DateFormat.yMMMd().format(expense.date)),
                     trailing: Text(
-                      '\$${expense.amount.toStringAsFixed(2)}',
+                      '₹${expense.amount.toStringAsFixed(2)}',
                       style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.green),
                     ),
                   ),
